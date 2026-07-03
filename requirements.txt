@@ -1,0 +1,16 @@
+# Core deep learning
+torch>=2.0
+torchvision>=0.15
+
+# Computer vision / face detection / Grad-CAM overlay
+opencv-python>=4.8
+
+# Web app
+streamlit>=1.30
+
+# Real-time webcam streaming for app.py's "Live Webcam" mode
+# (Mode B, st.camera_input snapshots, needs none of these two)
+streamlit-webrtc>=0.47
+av>=10.0
+
+numpy>=1.24
